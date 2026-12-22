@@ -72,6 +72,18 @@ visa-fraud-analytics/
 * **Hypothesis Testing (`fraud_statistical_validation.xlsx`):** Conducted two-proportion / mean **z-tests** to verify whether fraud rates and transaction amounts in high-risk behavioural segments are statistically significant compared to the overall population baseline.
 * **Dynamic Top-50 Risk Ranking:** Built an automated lookup table using `INDEX`, `MATCH`, `LARGE`, `VAR`, and `IF` formulas to dynamically surface the top 50 highest-risk transactions and flag threshold breaches.
 * **Executive Checklists:** Cross-checked Excel summary metrics against MySQL views to confirm zero variance across platforms.
+-- 
+<table>
+  <tr>
+    <td width="50%" align="center">
+     <img width="1366" height="768" alt="Screenshot (134)" src="https://github.com/user-attachments/assets/1c956cb7-4b00-4540-ac9c-c4ad023d8e7c" />
+    </td>
+    <td width="50%" align="center">
+     <img width="1366" height="768" alt="Screenshot (135)" src="https://github.com/user-attachments/assets/b430ac23-1e20-4c87-b9b6-e730365eba94" />
+    </td>
+  </tr>
+</table>
+--
 
 ### Week 4: Interactive Fraud Monitoring Dashboard (Power BI)
 * **Data Modeling (`visa_fraud_dashboard.pbix`):** Connected scored transaction outputs and SQL views into a **Star Schema** using Power Query (M Language), custom DAX measures, and a dedicated calendar/time dimension table.
