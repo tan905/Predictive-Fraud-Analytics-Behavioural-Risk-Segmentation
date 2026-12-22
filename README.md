@@ -98,7 +98,7 @@ visa-fraud-analytics/
       <img width="1366" height="768" alt="Screenshot (127)" src="https://github.com/user-attachments/assets/636c7a6d-7fcc-470a-abc9-5fdbc3007b53" />
     </td>
     <td width="50%" align="center">
-      <b>Page 4: ID's under high risk</b><br />
+      <b>Page 4: Executive Summary</b><br />
       <img width="1366" height="768" alt="Screenshot (128)" src="https://github.com/user-attachments/assets/d0b53564-f7b6-4982-96f5-9cb887d69a3b" />
     </td>
   </tr>
