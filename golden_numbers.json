@@ -1,0 +1,8 @@
+{
+  "transactions": 283726,
+  "fraud_count": 473,
+  "total_fraud_loss": 58591.39,
+  "selected_model": "hist_gradient_boosting",
+  "pr_auc": 0.7505136599742382,
+  "roc_auc": 0.9776900567656781
+}
